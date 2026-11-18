@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYVzIiSaMgWph3WXEX39A6G0H7f5l68ikxea+fiFgaEsm4fxLdK3bfRN0N/dDxJEi2y0YfqMp74AskS6HTD12KgQ=
-SHA256 (Pkgfile) = 2f1d32426ac0b37e49c9ab5b478cb0a139a4346813aa83bf24e99f239c934016
+RWRnRXDi4PZhYTje/QCaTGpW/s3Pq00EZk20FnBiCXK5J5ipp/epnQOu+iXQ9RgxM3qQ129fzyWFcL9GFxob2gnpJHjbomIVmw8=
+SHA256 (Pkgfile) = a852b567bfee3f1d7b58c66f136d21a8be34b2b572ea0d5385ae328463e62799
 SHA256 (.footprint) = b50233c7fb4cce0ee346d042c7d39483503a94dced15add40f5ac03aea1d4570
-SHA256 (llvm-project-23.1.5.src.tar.xz) = fb50b1eac93ddeb3aa8dab4cfe324dff74f4a9c2bdee6160c9e36188f8d06a6e
+SHA256 (llvm-project-23.1.6.src.tar.xz) = d3b86ab29cfb4445a6652e5c2642ccc75e04e38084dde3701d323320f35a31da
