@@ -5,7 +5,7 @@
 # Depends on: libyaml python3-cython
 
 name=python3-pyyaml
-version=6.0.3
+version=6.0.4
 release=1
 source=(https://pypi.org/packages/source/p/pyyaml/pyyaml-$version.tar.gz)
 

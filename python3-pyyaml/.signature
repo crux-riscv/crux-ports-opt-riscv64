@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYf5eTGzBhIbftHy4XskZZJy1BNZwrk+W3HMUi7Px15u8JcGeRG5CnoziVoI1IgD6wcW2emL65d4mjxxETGzG3As=
-SHA256 (Pkgfile) = 59661c36fb5590f7553517cbf8f1e46a7374d294ed24758f74635172a1d1de8f
-SHA256 (.footprint) = 96d578279586aa3af4d4e54c3f77e7d8bcf7d4e323dcc7580e6e7f5df9d606c9
-SHA256 (pyyaml-6.0.3.tar.gz) = d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f
+RWRnRXDi4PZhYWsbrdNXWKLQrIrG2Wduj+XJAUC0aeDR3o9JjJDx23iTqFjNlj+J5aUDCSrndaX/bitp8I2/PdRPI/1kH5+/bgE=
+SHA256 (Pkgfile) = 38c455a3b10615d57f174ecc511f4bdb4030deb2efffd4e68adb4bafbbca4a21
+SHA256 (.footprint) = ce70d62e904a8904b524fb237ead6773c9be0851bc62dafc5f01c4806d156f52
+SHA256 (pyyaml-6.0.4.tar.gz) = e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a
