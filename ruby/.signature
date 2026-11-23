@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYRiyYCcRabjoWa6YdGAeImGaEAM7vq3tjn/TwwnMpb47LJUNrCyCIxo3s0NjD3BL9BmBvdfce/xFDgKRV4rKDQo=
-SHA256 (Pkgfile) = a65a099a1e40c611d911f1fdf722235327b38e56c2fcdf40c224d34cfa71f4b2
-SHA256 (.footprint) = 37bebb7849db9990ea75a3eff99583546905d7e1502c9a0803824dfebc4f5fa7
-SHA256 (ruby-4.0.9.tar.xz) = a8057adb39f51ad6dc3106237504c93dd792bb515837b4fe7817ae21ed7e51f4
+RWRnRXDi4PZhYWoga/V+E0Z0vKIVniTX4O4yj7gIPcJ0wEQm3ubgVwA/YHrX0YDdk3lWh7D0cBDEkrG+BQ6I8h77kndst1/IGwo=
+SHA256 (Pkgfile) = 74adfe69f266ad5a5ee09097af669eaf408f50f98b4f4d631cf72c50fcdb4494
+SHA256 (.footprint) = 9777ad6045ad608c83f9b1a618b0bc68e8f6fbe8cec1b702d57152fa30952569
+SHA256 (ruby-4.0.10.tar.xz) = 1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8
