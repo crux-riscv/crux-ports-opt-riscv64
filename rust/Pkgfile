@@ -5,7 +5,7 @@
 # Optional: libgit2
 
 name=rust
-version=1.100.0
+version=1.100.1
 _date=2026-10-01
 _rustc=1.99.0
 _cargo=$_rustc
@@ -175,6 +175,7 @@ EOF
     export RUSTFLAGS+=' -C link-arg=-fuse-ld=bfd'
 
     unset CFLAGS CXXFLAGS
+    unset RUSTFLAGS CARGO_ENCODED_RUSTFLAGS RUSTC_BOOTSTRAP CARGO_INCREMENTAL RUSTC_WRAPPER
 
     { [ ! -e /usr/include/libssh2.h ] ||
         export LIBSSH2_SYS_USE_PKG_CONFIG=1; }
