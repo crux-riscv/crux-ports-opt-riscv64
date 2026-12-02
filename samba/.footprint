@@ -175,9 +175,9 @@ lrwxrwxrwx	root/root	usr/lib/libndr-nbt.so.0 -> libndr-nbt.so.0.0.1
 lrwxrwxrwx	root/root	usr/lib/libndr-standard.so -> libndr-standard.so.0.0.1
 lrwxrwxrwx	root/root	usr/lib/libndr-standard.so.0 -> libndr-standard.so.0.0.1
 -rwxr-xr-x	root/root	usr/lib/libndr-standard.so.0.0.1
-lrwxrwxrwx	root/root	usr/lib/libndr.so -> libndr.so.6.1.0
-lrwxrwxrwx	root/root	usr/lib/libndr.so.6 -> libndr.so.6.1.0
--rwxr-xr-x	root/root	usr/lib/libndr.so.6.1.0
+lrwxrwxrwx	root/root	usr/lib/libndr.so -> libndr.so.6.2.0
+lrwxrwxrwx	root/root	usr/lib/libndr.so.6 -> libndr.so.6.2.0
+-rwxr-xr-x	root/root	usr/lib/libndr.so.6.2.0
 lrwxrwxrwx	root/root	usr/lib/libnetapi.so -> libnetapi.so.1.0.0
 lrwxrwxrwx	root/root	usr/lib/libnetapi.so.1 -> libnetapi.so.1.0.0
 -rwxr-xr-x	root/root	usr/lib/libnetapi.so.1.0.0
@@ -573,6 +573,7 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/check_output.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/claims.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/downgradedatabase.py
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/durable_file_id.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/gmsa.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/http_chunk.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/blackbox/http_content.py
@@ -726,6 +727,7 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/samba/tests/krb5/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/ldap_whoami.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/libsmb-basic.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/libsmb.py
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/libsmb_lock.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/loadparm.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/logfiles.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/samba/tests/lsa_string.py
