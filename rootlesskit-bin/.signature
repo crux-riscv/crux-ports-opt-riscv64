@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYeWTcZRmoyYS/NT0W3fMDvgsKONhmIFgeEi+9o02c6na71bfHG9v2WuOdJFFhyMQlln9nQz+t7H1hPfBRL6nQQA=
-SHA256 (Pkgfile) = b616fbfa4fff93658e644d4571fa0a0505daa4987386d751996308a4b5237ab3
+RWRnRXDi4PZhYSFqLDHfh+PWYKH1h3G6uo6ARdhNhwTJfCaG3b2PNJJKUR1JyK414taYB6hH0RjuydIEC+O4Ytu+0+Ui0IKcSgY=
+SHA256 (Pkgfile) = 78426422da27eb1b8f4767c5f072c3393b43692ea0abc8d31fcd1fdb65d9e329
 SHA256 (.footprint) = 62b5bd38ad6c44b9bccfedc8dfae7d08bbf3a019039ca7d0c79a48fff59d7635
-SHA256 (rootlesskit-3.3.0-riscv64.tar.gz) = a0cc6be82af0d416d87f310809242e828edebc4d49771f9eaa867157cb9e93c0
+SHA256 (rootlesskit-3.4.0-riscv64.tar.gz) = 95787d328baedc95ddb63ad5c11eadc01c7bcfc785b2694fbff601f6ce599a94
