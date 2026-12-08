@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYYlHZY56irQ2yloGlhX54jBdMMAltKUR3KM2i6BBYYB//qTBNhm/2qI70qLSrK+GJmYdqgsbkWxbOGOL1hNZ4Qg=
-SHA256 (Pkgfile) = 41a93c74280e7fbbafcb7869eeb591374a712f12f9ca9c5329bbbe879090adef
-SHA256 (.footprint) = aed3ac4bdbe5672a0ff98c0446bf81e40bed86a1a4b3756628abd08876e7e658
-SHA256 (poppler-26.11.0.tar.xz) = 41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb
+RWRnRXDi4PZhYSyNd1uCmsKluWNfk2/ITfqeIVZUcCqsx+bx4YOcfR3h98Oztv5Xjdl/UAaxWETqeGAPN84uVmofhUvxAwlAqAs=
+SHA256 (Pkgfile) = d1f7c531b4900b0fe1a25f45b23a807d04cc7a639573da9701c581064b73284c
+SHA256 (.footprint) = c9dd02053d664b3c1e8ea100fb53b7ab08f4d343f27c3a5870f027b524ac4526
+SHA256 (poppler-26.12.0.tar.xz) = 1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024
