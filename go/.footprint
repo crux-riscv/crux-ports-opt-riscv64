@@ -68,7 +68,8 @@ drwxr-xr-x	root/root	usr/lib/go/lib/fips140/
 -rw-r--r--	root/root	usr/lib/go/lib/fips140/inprocess.txt
 -rw-r--r--	root/root	usr/lib/go/lib/fips140/v1.0.0-c2097c7c.zip
 -rw-r--r--	root/root	usr/lib/go/lib/fips140/v1.0.0.txt
--rw-r--r--	root/root	usr/lib/go/lib/fips140/v1.26.0.zip
+-rw-r--r--	root/root	usr/lib/go/lib/fips140/v1.26.0-cd900eea.zip
+-rw-r--r--	root/root	usr/lib/go/lib/fips140/v1.26.0.txt
 drwxr-xr-x	root/root	usr/lib/go/lib/hg/
 -rw-r--r--	root/root	usr/lib/go/lib/hg/goreposum.py
 drwxr-xr-x	root/root	usr/lib/go/lib/time/
@@ -1455,6 +1456,7 @@ drwxr-xr-x	root/root	usr/lib/go/src/cmd/compile/internal/ssa/_gen/vendor/golang.
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/pair.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/passbm_test.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/phiopt.go
+-rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/phiopt_test.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/poset.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/poset_test.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/compile/internal/ssa/print.go
@@ -3877,6 +3879,7 @@ drwxr-xr-x	root/root	usr/lib/go/src/cmd/internal/obj/arm64/
 -rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/line.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/line_test.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/link.go
+-rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/link_test.go
 drwxr-xr-x	root/root	usr/lib/go/src/cmd/internal/obj/loong64/
 -rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/loong64/anames.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/internal/obj/loong64/asm.go
@@ -4607,6 +4610,8 @@ drwxr-xr-x	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/
 drwxr-xr-x	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/dirhash/
 -rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/dirhash/hash.go
 drwxr-xr-x	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/
+-rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/mldsa.go
+-rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/mldsa_stub.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/note/note.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/server.go
 -rw-r--r--	root/root	usr/lib/go/src/cmd/vendor/golang.org/x/mod/sumdb/test.go
@@ -6381,6 +6386,8 @@ drwxr-xr-x	root/root	usr/lib/go/src/crypto/tls/internal/fips140tls/
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/key_schedule.go
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/key_schedule_test.go
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/link_test.go
+-rw-r--r--	root/root	usr/lib/go/src/crypto/tls/policy.go
+-rw-r--r--	root/root	usr/lib/go/src/crypto/tls/policy_test.go
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/prf.go
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/prf_test.go
 -rw-r--r--	root/root	usr/lib/go/src/crypto/tls/quic.go
@@ -8747,6 +8754,10 @@ drwxr-xr-x	root/root	usr/lib/go/src/internal/lazyregexp/
 -rw-r--r--	root/root	usr/lib/go/src/internal/lazyregexp/lazyre.go
 drwxr-xr-x	root/root	usr/lib/go/src/internal/lazytemplate/
 -rw-r--r--	root/root	usr/lib/go/src/internal/lazytemplate/lazytemplate.go
+drwxr-xr-x	root/root	usr/lib/go/src/internal/mediatype/
+-rw-r--r--	root/root	usr/lib/go/src/internal/mediatype/consume_test.go
+-rw-r--r--	root/root	usr/lib/go/src/internal/mediatype/mediatype.go
+-rw-r--r--	root/root	usr/lib/go/src/internal/mediatype/mediatype_test.go
 drwxr-xr-x	root/root	usr/lib/go/src/internal/msan/
 -rw-r--r--	root/root	usr/lib/go/src/internal/msan/doc.go
 -rw-r--r--	root/root	usr/lib/go/src/internal/msan/msan.go
@@ -11717,6 +11728,7 @@ drwxr-xr-x	root/root	usr/lib/go/src/runtime/race/testdata/
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/issue12225_test.go
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/issue12664_test.go
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/issue13264_test.go
+-rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/issue82771_test.go
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/main_test.go
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/map_test.go
 -rw-r--r--	root/root	usr/lib/go/src/runtime/race/testdata/mop_test.go
@@ -16329,10 +16341,14 @@ drwxr-xr-x	root/root	usr/lib/go/test/fixedbugs/issue8060.dir/
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue81687.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8183.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue81863.go
+-rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue81990.go
 drwxr-xr-x	root/root	usr/lib/go/test/fixedbugs/issue8280.dir/
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8280.dir/a.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8280.dir/b.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8280.go
+-rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue82825.go
+-rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue82865.go
+-rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue83036.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8311.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8325.go
 -rw-r--r--	root/root	usr/lib/go/test/fixedbugs/issue8336.go
