@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYRIozgbKc558dTBhxdUg5olwMUNtm/9JLEwASFrjo23nfpgM67XhS/l/sUrXzbJxKnFfmw7WBDqMVFgoHvuXcgc=
-SHA256 (Pkgfile) = 08415491688f35fb624d19c1d20ffb522f245372e21ea70b6a03b30c8a3d0bd2
-SHA256 (.footprint) = efb33077fc488e139bf212342fffd4e4b29519879c667cf815b10b2c4695f95f
-SHA256 (tdb-1.4.15.tar.gz) = fba09d8df1f1b9072aeae8e78b2bd43c5afef20b2f6deefa633aa14a377a8dd2
+RWRnRXDi4PZhYaSOJS9zThhjPa2MaNS0qzS4PduRKjrHOFy4x0M6ZUWedlxfMDRWyp/ghVNPjSnhETAv9tGg+JBM9awV8vwubgY=
+SHA256 (Pkgfile) = 1db456304b62b19606ed715f2dc41ab2de4aa1576d27acea7aad6887d1920091
+SHA256 (.footprint) = 098dd514a3a1fd4b6ef7e01f0059e75406426aad167c7c085398b74c362fc0fb
+SHA256 (tdb-1.4.16.tar.gz) = 2e0482c4c8578f0b740bff6b849dbe8a0c79e601edbf4f8fe25f2bee58b98ec8
 SHA256 (tdb-man-pages.tar.xz) = 4ba01bfb0ea6d3572a00b1993783053d42170299cda5fa842629a231b957ae2f
