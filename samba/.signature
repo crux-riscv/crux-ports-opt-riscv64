@@ -1,7 +1,7 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYRRc/VJquBMq8lq31l6fDhZgymmdmL3/GWQxR/3EX3R8P+07P9K19dvlVTfN3LZdtLkbo790/6C80aon2k6YDgg=
-SHA256 (Pkgfile) = 2e76d8135ae9b03b15bf890817a5fd3fa90c9610ca3fecc46e926aedca7d2482
+RWRnRXDi4PZhYTuMt11gVOnrKZd2WoTe1LZM1yUrrLoCVj0udaDJNye9THqD4xiMwMEJoUhgxYYAGtGenf3OAphxEpAQhydTcAY=
+SHA256 (Pkgfile) = 0d4a122ab5bc60354ceac868bc8fc1cbf8053b504922e770800b34e89dd2c420
 SHA256 (.footprint) = baf9e6c2563dc46f02d861a4edda8c5e5068b0e01224e199ec8acbdaed02a95d
-SHA256 (samba-4.25.2.tar.gz) = d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26
+SHA256 (samba-4.25.3.tar.gz) = c16093f019b82c36b18e261d7719e6ccb3a9cbe4c86da3c94f2474f7629f0f34
 SHA256 (samba.rc) = 0ab5a29dd85d5107cea902c21dd8426d20c3bcb2ce28a5add10d572bb88adc63
 SHA256 (samba.pam) = c872a9efb2f7151e51e10fada4a75d69f5f5bd5afb1db29b64e8288c7cdc8b20
