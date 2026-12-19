@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYROWroJHGAiD9pnzOYMD4dgEm+q+l7b0teFD3wQQ3AZ1KB9xQ4rY6x0TNt0uE6OkQFlLDYsZP0NM03Nlz6zq1wA=
-SHA256 (Pkgfile) = daa7190c99fb54fcd46a6c7d8d2e809ce2b6f7b145ab84a55920cf821760ddbb
+RWRnRXDi4PZhYXnmHXA69OINzBOHLlWz0s2QvqkHLVRFmS5yLffe86SkgxXPHVbLbdAlvdyAa+kZz/0Q6Lm2fjyNPYnuZc98Nwo=
+SHA256 (Pkgfile) = ab73a6b76c8f4a37938f52ba3b3ec2f4d9877f9784c158ae1e60ef46b02daadc
 SHA256 (.footprint) = 82ad47d8386d1b47d35d03f43dfc9ea24d031b69c22d85c49c496d00c18ff6f5
-SHA256 (libjpeg-turbo-3.2.1.tar.gz) = c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f
+SHA256 (libjpeg-turbo-3.2.2.tar.gz) = 6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a
