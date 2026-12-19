@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYca5m3ZE+3d4tz0aH5uAAO9I4f/S80CDDfYj+BE0Olv9SttWsK2yq3ip68XX1c+eqK4ZZwjp908IbBUBfprKeQI=
-SHA256 (Pkgfile) = 3d15e5392cb7ac91e85298ddd43726becf7784fc524965cf32bd6f3a5f494373
-SHA256 (.footprint) = 4620135c8d78a30681c7bc37e47e32e2fcfd3242fa5fe7df105f4ce6a1c95901
-SHA256 (talloc-2.5.0.tar.gz) = 912afa237510ae542a7733998eb18a12bcda35ab6729c8e2ddb43e8d0ebab007
+RWRnRXDi4PZhYQK3QJusWG/Lg0E4jQBZMqBefHq0djZLsMAvtm2JIsp39aD0Dk4Iq8tv9c3E6f938yZ1r7yrnPrFG7dpmlQVJgU=
+SHA256 (Pkgfile) = 5cd22f02ab8315c196a5a81450ea3dda06d47d2676297d21eb75273fb6ae26c2
+SHA256 (.footprint) = 03aad003878566e8bb991f0a1945cc89a883edd33a71f4202b48f465d49bb802
+SHA256 (talloc-2.6.0.tar.gz) = 26e4cfaaf37ef924b453079fcc08ef5deb612caf6579b11fe29ebedd6f60d93d
 SHA256 (talloc-man-pages.tar.xz) = ccaa229413cb28235c9e0bf819119c171730e4782fa176ff87605bdb88a7925a
