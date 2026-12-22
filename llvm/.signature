@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYdSEFfflO0Nsr9W6TI+2042UCIiPQsTBthMaUqBsp2gkSuJvF8K8GmMmgvJpoCjAE3uruqq9yDv+R2zR9QYBvgc=
-SHA256 (Pkgfile) = f64947f4d2a76f3ac2b9c637b7cf0268fb468325a1c8db440ec5ef0be225a090
-SHA256 (.footprint) = 01a066473fe3e8c6afa58d945ab1c58518696e58be1e512d727820b1e07f329d
-SHA256 (llvm-project-23.1.7.src.tar.xz) = dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c
+RWRnRXDi4PZhYQB+Jq+rhondYs3n5Nivrds2OoCm/Z0gWRIOxZ6NX+lZUoXP/AfEZXukWTDINpbz6ND8tjg4mK8k3rIcuthhqwE=
+SHA256 (Pkgfile) = a5f30a641569fff9f20893f169cd2e69841823c53dfd1ee032b880406686eb42
+SHA256 (.footprint) = 40bdbaabad6feb0bae43c5ebd50ca07fe9c32a9d25c24db9c60f841f9d245b5a
+SHA256 (llvm-project-23.1.8.src.tar.xz) = 3c29e3e3f31b01df916fabbbf3590bb1901e6e88f96daa1891f9722a33916433
 SHA256 (install-prefix.patch) = 2649b61a459eb6d8a9aca38ab411aec27eeae57fe82e32d135db4ccb353c9dda
