@@ -6,37 +6,50 @@
 # Optional: brotli c-ares icu libnghttp3 libngtcp2 simdjson simdutf
 
 name=nodejs
-version=26.14.0
+version=26.15.1
 release=1
 source=(https://nodejs.org/dist/v$version/node-v$version.tar.xz
   6bd4bdded4fe666dc90872fd4472b967b6e5cd55.patch
   v8-riscv-trap-handler.patch
+  nodejs-26.14.0-simdutf-use-system-header.patch
   unbundle-uv.patch)
 
 build() {
   cd node-v$version
 
+  prt-get isinst simdutf && patch -Np1 -i $SRC/nodejs-26.14.0-simdutf-use-system-header.patch
   patch -Np1 -i $SRC/unbundle-uv.patch
   rm deps/uv/uv.gyp deps/zlib/zlib.gyp
 
   prt-get isinst brotli && PKGMK_NODEJS+=' --shared-brotli'
   prt-get isinst c-ares && PKGMK_NODEJS+=' --shared-cares'
-  prt-get isinst icu && PKGMK_NODEJS+=' --with-intl=system-icu'
+  prt-get isinst icu && PKGMK_NODEJS+=' --with-intl=system-icu' || PKGMK_NODEJS+=' --with-intl=small-icu'
   prt-get isinst libnghttp3 && PKGMK_NODEJS+=' --shared-nghttp3'
   prt-get isinst libngtcp2 && PKGMK_NODEJS+=' --shared-ngtcp2'
+  prt-get isinst rust || PKGMK_NODEJS+=' --v8-disable-temporal-support'
   prt-get isinst simdjson && PKGMK_NODEJS+=' --shared-simdjson'
   prt-get isinst simdutf && PKGMK_NODEJS+=' --shared-simdutf'
 
-  CFLAGS="$CFLAGS -g0 -Wl,--no-keep-memory -fuse-ld=gold -Wl,--no-map-whole-files -Wl,--no-keep-files-mapped -DHWY_BROKEN_EMU128=0" \
+  export BUILDTYPE=Release
+  sed -i -e "/DEPFLAGS =/d" tools/gyp/pylib/gyp/generator/make.py
+  sed -i -e "/'-O3'/d" common.gypi node.gypi
+  sed -i -e "/'cflags!': \['-O2'\]/d" \
+    -e "/'cflags':/s/-O3/-O2/g" \
+    tools/v8_gypfiles/toolchain.gypi
+
+  CFLAGS="$CFLAGS -g0 -ffat-lto-objects -DHWY_BROKEN_EMU128=0" \
   CXXFLAGS="$CFLAGS" \
-  ./configure ${PKGMK_NODEJS} \
+  GYP_DEFINES="linux_use_gold_flags=0 linux_use_bundled_binutils=0 linux_use_bundled_gold=0" \
+  ./configure $PKGMK_NODEJS \
     --prefix=/usr \
     --ninja \
     --without-npm \
     --shared-libuv \
     --shared-zlib \
     --shared-openssl \
-    --shared-nghttp2
+    --openssl-use-def-ca-store \
+    --shared-nghttp2 \
+    --experimental-quic
 
   make DESTCPU="riscv64" ARCH="riscv64" VARIATION=""
   make DESTDIR=$PKG install
