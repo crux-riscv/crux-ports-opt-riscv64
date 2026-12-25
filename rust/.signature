@@ -1,11 +1,11 @@
 untrusted comment: verify with /etc/ports/opt-riscv64.pub
-RWRnRXDi4PZhYb/P6a2DmhBpWV4Ip/EU7aqSSNLnsZaBt6nl+SuBWmW4Ild/L8Hz2+nP0zQ7ZVPsRSoHztblTUephru/rAYJzwg=
-SHA256 (Pkgfile) = d8f07a437a78cc8f04a4bf29620041f2e3554e0bb424ff8243954635bf1fa5a3
-SHA256 (.footprint) = b3d7b0250353534854540e084f32a88b18acf6f1f5eea20594ae01f69a5a6567
-SHA256 (rustc-1.100.1-src.tar.xz) = 0478d9d8c0e462dfc51bc277c77dab80de8f93d83a39ad8f258bf92e6678a5ad
-SHA256 (rust-std-1.99.0-riscv64gc-unknown-linux-gnu.tar.xz) = 646847eb1d0b58c55118390a2b1a6af871e4bc581651b5047dcbdfd0a24629f9
-SHA256 (rustc-1.99.0-riscv64gc-unknown-linux-gnu.tar.xz) = 80db2efdcf26ba75b1c38c6da896ff332d1bb6d0fbde6b1d2336a7ea475c6e40
-SHA256 (cargo-1.99.0-riscv64gc-unknown-linux-gnu.tar.xz) = 999311c0ee828b3988f16abcd586d1189ebab6d37081197d89a9883c4b7d2134
+RWRnRXDi4PZhYX7JHN3g3WanxxkYyBtjuof5rTfXyHfk6yvI1RtmewipmpZS4Ct7tjbodHToyV76z8Qm3I5JWhRM5GAV5AxRZQk=
+SHA256 (Pkgfile) = 74a510c7a054be8b3fddce2f2429b2340600c154d0f6cda8a37da65cf1898c79
+SHA256 (.footprint) = 283358a44154162468ed5ffa65afb086cdbdd4aca44c08244cfec9315f2fdd74
+SHA256 (rustc-1.101.0-src.tar.xz) = cbf1722005834f9a35d2154c8030a20a948da03c5299d6aa33dbca82ea43a04a
+SHA256 (rust-std-1.100.0-riscv64gc-unknown-linux-gnu.tar.xz) = 16cec9f627c90653554121dcbff860f43144a5767afc8872697b4d56c65c9065
+SHA256 (rustc-1.100.0-riscv64gc-unknown-linux-gnu.tar.xz) = ab1f3d30020864df7b380cf7e5638765e37c25a3a8dd9b3f6ad6dbd1e7131fff
+SHA256 (cargo-1.100.0-riscv64gc-unknown-linux-gnu.tar.xz) = ac123fd9667bb088695bcfa4ea8234771953da786912ee4234f1858dcec9871e
 SHA256 (0001-bootstrap-Change-libexec-dir.patch) = d805895fb3cb7df941575f2773a80fccb31e0f87d471cde8a0b5097180261508
 SHA256 (0002-bootstrap-Change-bash-completion-dir.patch) = ffb7cda480b4d48fc82e5c3683afbf692214d086e640e154b0363014b9173fb3
 SHA256 (0003-bootstrap-Workaround-for-system-stage0.patch) = 210da95ea32ba3b499b5c9eef30bf00708af9d764d6173c1204cc42c65df78e7

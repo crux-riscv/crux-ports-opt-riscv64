@@ -5,9 +5,9 @@
 # Optional: libgit2
 
 name=rust
-version=1.100.1
-_date=2026-10-01
-_rustc=1.99.0
+version=1.101.0
+_date=2026-11-12
+_rustc=1.100.0
 _cargo=$_rustc
 release=1
 
@@ -75,7 +75,7 @@ build() {
 
 cat <<- EOF > $SRC/bootstrap.toml
 profile = "dist"
-change-id = 162423
+change-id = 163731
 
 [llvm]
 download-ci-llvm = false
